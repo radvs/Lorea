@@ -1,0 +1,23 @@
+@layer os.tokens, os.base, lorea.tokens, lorea.reset, os.ctrls, os.util, lorea.base, lorea.parts;
+
+@import url("../_content/OS.Web/css/os-web.css?v=a7ed1e9413ea");
+@import url("./layers/lorea.tokens.css?v=a7ed1e9413ea");
+@import url("./layers/lorea.typography.css?v=a7ed1e9413ea");
+@import url("./layers/lorea.base.css?v=a7ed1e9413ea");
+@import url("./layers/parts/lorea.header.css?v=a7ed1e9413ea");
+@import url("./layers/parts/lorea.footer.css?v=a7ed1e9413ea");
+@import url("./layers/parts/lorea.doc.css?v=a7ed1e9413ea");
+@import url("./layers/parts/lorea.index.css?v=a7ed1e9413ea");
+@import url("./layers/parts/lorea.layout.css?v=a7ed1e9413ea");
+@import url("./layers/parts/lorea.goals.css?v=a7ed1e9413ea");
+@import url("./layers/parts/lorea.sidebar.css?v=a7ed1e9413ea");
+@import url("./layers/parts/lorea.home.css?v=a7ed1e9413ea");
+@import url("./layers/parts/lorea.map.css?v=a7ed1e9413ea");
+@import url("./layers/parts/lorea.flow.css?v=a7ed1e9413ea");
+@import url("./layers/parts/lorea.package.css?v=a7ed1e9413ea");
+@import url("./layers/parts/lorea.topic.css?v=a7ed1e9413ea");
+@import url("./layers/parts/lorea.code.css?v=a7ed1e9413ea");
+@import url("./layers/parts/lorea.path.css?v=a7ed1e9413ea");
+@import url("./layers/parts/lorea.loading.css?v=a7ed1e9413ea");
+@import url("./layers/parts/lorea.pages.css?v=a7ed1e9413ea");
+@import url("./layers/parts/lorea.motion.css?v=a7ed1e9413ea");
